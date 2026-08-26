@@ -1,0 +1,7 @@
+{
+  "name": "Movie Recap AI Studio",
+  "description": "AI-powered Myanmar and English movie recap video editor with scene detection, voice-over, subtitles, and text blurring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
